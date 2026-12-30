@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# secrets : jamais dans git
+.env
+credentials.json
+tokens/
+.streamlit/secrets.toml
+
+# données locales (carte du drive, instantanés, sauvegardes)
+data/
+
+# outils et fichiers de préparation perso
+.agents/
+.claude/
+/*.bat
