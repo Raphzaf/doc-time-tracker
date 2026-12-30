@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#6D28D9"
+backgroundColor = "#FBFAFD"
+secondaryBackgroundColor = "#F4F1FA"
+textColor = "#17132B"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseRadius = "10px"
+borderColor = "#E9E6F0"
+showWidgetBorder = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# chaque fichier enregistré relance l'app : les modifications en direct s'affichent tout de suite
+runOnSave = true
