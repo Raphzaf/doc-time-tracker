@@ -1,0 +1,28 @@
+[project]
+name = "doc-time-tracker"
+version = "1.0.0"
+description = "Temps passé par personne et par client, reconstitué depuis l'activité Google Drive."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "UP017"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+# Typage strict sur le back-end. app.py et ui.py (Streamlit, HTML) restent hors périmètre.
+files = ["doctime/sessionize.py", "doctime/ingest.py", "doctime/repository.py", "doctime/pipeline.py",
+         "doctime/migrate.py", "doctime/db.py", "doctime/config.py", "doctime/service.py", "doctime/api.py"]
+check_untyped_defs = true
+disallow_untyped_defs = true
+warn_unused_ignores = true
